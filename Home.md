@@ -1,13 +1,15 @@
-How the draft will work:
+**Registration**
+
 1. You will register here: REDACTED UNTIL DRAFT
 2. Use your league name used in  the captains.csv attached below (it's the one you registered with, this is in case you changed it recently).
 3. Use a team name that is unique and original. If you copy someone else's team, you suck and we will be forced to redo the registration process for everyone.
 4. After you register, you will be given further instruction.
 
+***
 
-
-Draft:
+**Draft**
 (prereq: you should be registered)
+
 1. Go to REDACTED UNTIL DRAFT
 2. If you see the name as "Connecting...", let BD or Sean know. This usually means you registered late, and everyone has to refresh their client (sorry, Sean is a bad developer)
 3. You should see your team name and points at the top.
@@ -27,7 +29,9 @@ Instructions:
 
 - After you see this message: "CAPTAIN bought PLAYER for POINTS", there is no more bidding on that player anymore. The draft will pause until the admin starts the next round of bidding.
 
-Useful additional information:
+***
+
+**Useful additional information**
 
 Remaining Captains Points will tell you all the current amount of points a captain has to bid with. It will be updated every round.
 
