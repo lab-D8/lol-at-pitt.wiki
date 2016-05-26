@@ -20,13 +20,12 @@ Instructions:
   - You can press +1 to add 1 to the current bid (if you have enough points). This can be surprisingly to some people, because this isn't +1 when you submit, it is +1 of the current bid, so you will ALWAYS outbid the current bidder.
   - +5 works the same as +1, except.. it add 5.
 
-After 10 seconds without anyone bidding, a countdown timer will start, it looks like this:
+- After 10 seconds without anyone bidding, a countdown timer will start, it looks like this:
 "4 seconds remaining..."
 
-You can still bid in this time, and it will restart the timer back to 15 seconds. PLEASE DO NOT ABUSE THIS. Shit takes hours if you needlessly abuse the system like this, and no one wants to stay up until 2 am doing a draft.
+- You can still bid in this time, and it will restart the timer back to 15 seconds. PLEASE DO NOT ABUSE THIS. Shit takes hours if you needlessly abuse the system like this, and no one wants to stay up until 2 am doing a draft.
 
-After you see this message: "CAPTAIN bought PLAYER for POINTS", there is no more bidding on that player anymore. The draft will pause until the admin starts the next round of bidding.
-------------------------------------
+- After you see this message: "CAPTAIN bought PLAYER for POINTS", there is no more bidding on that player anymore. The draft will pause until the admin starts the next round of bidding.
 
 Useful additional information:
 
