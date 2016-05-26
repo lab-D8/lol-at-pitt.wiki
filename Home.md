@@ -15,12 +15,10 @@ Draft:
 Instructions:
 - You will see "Currently waiting to bid on..PLAYER_NAME" whenever a new captain logs in (it lets them know where we are at).
 - When the admin starts a round, you will see: "The round has started, LET THE BIDDING BEGIN". When this occurs, you can do the following:
------------------------------
-- If no one has bid anything, you can bid 0.
-- You can input the bid you want, then press bid. If it is lower than the current bid (which rapidly updates), your bid will not be used.
-- You can press +1 to add 1 to the current bid (if you have enough points). This can be surprisingly to some people, because this isn't +1 when you submit, it is +1 of the current bid, so you will ALWAYS outbid the current bidder.
-- +5 works the same as +1, except.. it add 5.
------------------------------
+  - If no one has bid anything, you can bid 0.
+  - You can input the bid you want, then press bid. If it is lower than the current bid (which rapidly updates), your bid will not be used.
+  - You can press +1 to add 1 to the current bid (if you have enough points). This can be surprisingly to some people, because this isn't +1 when you submit, it is +1 of the current bid, so you will ALWAYS outbid the current bidder.
+  - +5 works the same as +1, except.. it add 5.
 
 After 10 seconds without anyone bidding, a countdown timer will start, it looks like this:
 "4 seconds remaining..."
